@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Huddle landing page with single introductory section</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <style>
+      body {
+        background-image: url("./images/bg-desktop.svg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-color: hsl(257, 40%, 49%);
+        font-family: "Poppins", sans-serif;
+      }
+
+      @media (max-width: 768px) {
+        body {
+          background-image: url("./images/bg-mobile.svg");
+        }
+      }
+    </style>
+  </head>
+  <body
+    class="text-white min-h-screen flex flex-col items-center justify-between p-2 md:p-10"
+  >
+    <!-- Header Logo -->
+    <header class="w-full max-w-6xl mb-2">
+      <img src="./images/logo.svg" alt="Huddle Logo" class="w-40 md:w-48" />
+    </header>
+
+    <!-- Main Section -->
+    <main
+      class="flex flex-col md:flex-row items-center justify-between max-w-6xl gap-10 md:gap-16"
+    >
+      <!-- Left: Illustration -->
+      <div class="md:w-1/2">
+        <img
+          src="./images/illustration-mockups.svg"
+          alt="Mockups Illustration"
+          class="w-full"
+        />
+      </div>
+
+      <!-- Right: Text Content -->    
+      <div class="md:w-1/2 text-center md:text-left">
+        <h1 class="text-3xl md:text-5xl font-semibold leading-snug mb-6">
+          Build The Community Your Fans Will Love
+        </h1>
+        <p class="text-lg text-gray-200 mb-8">
+          Huddle re-imagines the way we build communities. You have a voice, but
+          so does your audience. Create connections with your users as you
+          engage in genuine discussion.
+        </p>
+        <button
+          class="bg-white text-purple-700 font-semibold px-10 py-3 rounded-full shadow-lg hover:bg-purple-100 transition"
+        >
+          Register
+        </button>
+      </div>
+    </main>
+  </body>
+</html>
